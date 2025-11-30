@@ -103,7 +103,7 @@ This phase uses **realistic sales data** from a shop selling Milk, Bread, Eggs, 
 
 ---
 
-# 📦 Summary of My NumPy Learning
+#  Summary of My NumPy Learning
 
 I have completed a strong foundation of NumPy by learning:
 
@@ -116,27 +116,13 @@ I have completed a strong foundation of NumPy by learning:
 * Visualization integration with Matplotlib
 * File handling & image processing
 
-These four phases cover almost **80% of the NumPy** skills needed for:
-
-* Pandas
-* Data Analysis
-* Machine Learning
-* Deep Learning
 
 ---
 
-# 🚀 Next Steps
 
-* Learn Pandas (Series, DataFrames, indexing)
-* Learn data cleaning and preprocessing
-* Start exploratory data analysis (EDA)
-* Begin with beginner ML models (Linear Regression, KNN, etc.)
-
----
-
-# ⭐ About This Repository
+#  About This Repository
 
 This repository showcases my complete NumPy learning journey through structured phases and real practical use‑cases. It’s perfect for beginners who want a clean, progressive understanding of NumPy from basics to real‑world applications.
 
-Feel free to ⭐ the repo if you find it helpful!
+
 
